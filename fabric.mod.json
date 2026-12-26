@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "bubblemenu",
+  "version": "0.1.0",
+  "name": "Bubble Menu",
+  "description": "Glass bubble menu with manual and chat-based money tracking, armor HUD and shader controls.",
+  "environment": "client",
+  "entrypoints": { "client": ["bubble.BubbleMod"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
